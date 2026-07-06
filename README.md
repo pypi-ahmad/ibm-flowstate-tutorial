@@ -53,7 +53,7 @@ directories in restricted environments.
 ## References
 - Model checkpoint: `ibm-research/flowstate` on Hugging Face (revision `r1.1`)
 - `granite-tsfm` / `tsfm_public` library: https://github.com/ibm-granite/granite-tsfm
-- Dataset: `Monash-University/monash_tsf` (config `tourism_monthly`)
+- Dataset: Tourism Monthly `.tsf` from `sktime/tsf-datasets` (Monash TSF archive)
 
 ## License
 This repository is a tutorial wrapper. Licenses for FlowState weights, `granite-tsfm`, and the dataset are governed by
