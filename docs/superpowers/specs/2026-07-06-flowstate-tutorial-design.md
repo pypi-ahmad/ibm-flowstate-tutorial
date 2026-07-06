@@ -24,7 +24,7 @@ forecasting that runs end-to-end on **CPU** and optionally uses **GPU** when ava
 
 ## Data / Model
 - Model: `ibm-research/flowstate` (revision `r1.1`).
-- Dataset: `datasets.load_dataset("monash_tsf", "tourism_monthly")`.
+- Dataset: Tourism Monthly `.tsf` file downloaded from `sktime/tsf-datasets` (Monash TSF archive).
 
 ## Verification
 - `uv sync` installs dependencies.
