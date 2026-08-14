@@ -58,3 +58,5 @@ directories in restricted environments.
 ## License
 This repository is a tutorial wrapper. Licenses for FlowState weights, `granite-tsfm`, and the dataset are governed by
 their respective upstream projects. Review those licenses before commercial use.
+
+<p align="center">Made with ❤️ by Ahmad Mujtaba</p>
